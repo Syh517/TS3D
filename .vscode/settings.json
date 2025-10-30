@@ -1,0 +1,12 @@
+{
+    "jupyter.themeMatplotlibPlots": true,
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "/home/yyy/mysql"
+    },
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "/home/yyy/mysql"
+    },
+    "terminal.integrated.env.osx": {
+        "PYTHONPATH": "/home/yyy/mysql"
+    }
+}

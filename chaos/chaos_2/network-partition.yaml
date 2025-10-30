@@ -1,0 +1,24 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network-partition
+spec:
+  action: partition
+  mode: all
+  selector:
+    pods:
+      default:
+        - mysql-2
+  direction: both
+  target:
+    mode: all
+    selector:
+      pods:
+        default:
+          - mysql-1
+          - mysql-0
+          - mysql-3
+          - mysql-4
+          - mysql-5
+          - mysql-6
+  duration: '300s'
